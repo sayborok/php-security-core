@@ -1,0 +1,40 @@
+{
+    "name": "sayborok/php-security-core",
+    "description": "A lightweight, standalone PHP security class for SQLi, XSS, CSRF protection, Encryption, Secure Session, and more.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "php",
+        "security",
+        "sqli",
+        "xss",
+        "csrf",
+        "encryption",
+        "honeypot",
+        "password-hashing",
+        "argon2",
+        "signed-urls",
+        "uuid",
+        "xxe",
+        "directory-traversal"
+    ],
+    "authors": [
+        {
+            "name": "Burak Esen",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.0",
+        "ext-pdo": "*",
+        "ext-openssl": "*",
+        "ext-fileinfo": "*",
+        "ext-filter": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "SecurityCore\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}

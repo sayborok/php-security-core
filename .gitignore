@@ -1,0 +1,7 @@
+/vendor/
+/logs/
+/examples/uploads/
+.idea/
+.vscode/
+.DS_Store
+composer.lock
